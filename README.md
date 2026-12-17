@@ -1,7 +1,9 @@
 # team-mintc Homebrew tap
 
 ```sh
-brew install --cask team-mintc/tap/ccdad
+brew tap team-mintc/tap
+brew trust team-mintc/tap   # recent Homebrew refuses casks from untrusted taps
+brew install --cask ccdad
 ```
 
 | Cask | What it is |
