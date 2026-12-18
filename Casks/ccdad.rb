@@ -2,8 +2,8 @@
 # carries its own ccdad. render-cask.sh fills in the version and the dmg's
 # digest; the result is Casks/ccdad.rb in the project's Homebrew tap.
 cask "ccdad" do
-  version "0.33.0"
-  sha256 "26c55b380d5ebd49cf46f8876270135f209b36a2c7ead48bd089aa82c54f24ff"
+  version "0.33.1"
+  sha256 "d46f2331411c64290b8dc7c8430bdae613b31e34fbe3d1839107db4c2af3684f"
 
   url "https://github.com/team-mintc/ccdaddy/releases/download/v#{version}/Ccdad-#{version}.dmg"
   name "Ccdad"
